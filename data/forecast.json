@@ -1,180 +1,225 @@
 {
- "asof": "2026-11-24",
+ "asof": "2026-11-27",
  "horizon_days": 5,
  "universe_size": 150,
  "rows": [
   {
    "rank": 1,
-   "code": "457190",
-   "name": "이수스페셜티케미컬",
-   "close": 82200.0,
-   "votes": 1,
-   "weighted_return_pct": 13.27,
-   "methods": "기술적 분석"
+   "code": "180640",
+   "name": "한진칼",
+   "close": 252500.0,
+   "votes": 2,
+   "weighted_return_pct": 10.89,
+   "methods": "기술적 분석 · 시계열(ARIMA/Prophet)"
   },
   {
    "rank": 2,
-   "code": "307950",
-   "name": "현대오토에버",
-   "close": 362500.0,
+   "code": "457190",
+   "name": "이수스페셜티케미컬",
+   "close": 86200.0,
    "votes": 1,
-   "weighted_return_pct": 12.21,
+   "weighted_return_pct": 13.5,
    "methods": "기술적 분석"
   },
   {
    "rank": 3,
-   "code": "108490",
-   "name": "로보티즈",
-   "close": 294000.0,
+   "code": "307950",
+   "name": "현대오토에버",
+   "close": 375500.0,
    "votes": 1,
-   "weighted_return_pct": 11.78,
+   "weighted_return_pct": 12.74,
    "methods": "기술적 분석"
   },
   {
    "rank": 4,
-   "code": "028050",
-   "name": "삼성E&A",
-   "close": 59700.0,
+   "code": "108490",
+   "name": "로보티즈",
+   "close": 302500.0,
    "votes": 1,
-   "weighted_return_pct": 10.53,
-   "methods": "시계열(ARIMA/Prophet)"
-  },
-  {
-   "rank": 5,
-   "code": "018260",
-   "name": "삼성에스디에스",
-   "close": 184200.0,
-   "votes": 1,
-   "weighted_return_pct": 8.54,
-   "methods": "시계열(ARIMA/Prophet)"
-  },
-  {
-   "rank": 6,
-   "code": "352820",
-   "name": "하이브",
-   "close": 172800.0,
-   "votes": 1,
-   "weighted_return_pct": 7.17,
+   "weighted_return_pct": 12.0,
    "methods": "기술적 분석"
   },
   {
-   "rank": 7,
-   "code": "017670",
-   "name": "SK텔레콤",
-   "close": 67200.0,
+   "rank": 5,
+   "code": "009420",
+   "name": "한올바이오파마",
+   "close": 58000.0,
    "votes": 1,
-   "weighted_return_pct": 6.2,
+   "weighted_return_pct": 11.45,
+   "methods": "기술적 분석"
+  },
+  {
+   "rank": 6,
+   "code": "028050",
+   "name": "삼성E&A",
+   "close": 58600.0,
+   "votes": 1,
+   "weighted_return_pct": 10.58,
    "methods": "시계열(ARIMA/Prophet)"
+  },
+  {
+   "rank": 7,
+   "code": "0126Z0",
+   "name": "삼성에피스홀딩스",
+   "close": 385000.0,
+   "votes": 1,
+   "weighted_return_pct": 9.33,
+   "methods": "기술적 분석"
   },
   {
    "rank": 8,
-   "code": "035420",
-   "name": "NAVER",
-   "close": 156100.0,
+   "code": "192820",
+   "name": "코스맥스",
+   "close": 315000.0,
    "votes": 1,
-   "weighted_return_pct": 5.35,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 8.01,
+   "methods": "기술적 분석"
   },
   {
    "rank": 9,
-   "code": "086280",
-   "name": "현대글로비스",
-   "close": 206500.0,
+   "code": "352820",
+   "name": "하이브",
+   "close": 188600.0,
    "votes": 1,
-   "weighted_return_pct": 5.13,
+   "weighted_return_pct": 7.96,
    "methods": "기술적 분석"
   },
   {
    "rank": 10,
-   "code": "022100",
-   "name": "포스코DX",
-   "close": 21400.0,
+   "code": "021240",
+   "name": "코웨이",
+   "close": 98100.0,
    "votes": 1,
-   "weighted_return_pct": 5.07,
-   "methods": "기술적 분석"
+   "weighted_return_pct": 3.8,
+   "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 11,
-   "code": "090430",
-   "name": "아모레퍼시픽",
-   "close": 139800.0,
+   "code": "036930",
+   "name": "주성엔지니어링",
+   "close": 156900.0,
    "votes": 1,
-   "weighted_return_pct": 4.66,
-   "methods": "기술적 분석"
+   "weighted_return_pct": 1.43,
+   "methods": "ML(LightGBM)"
   },
   {
    "rank": 12,
-   "code": "021240",
-   "name": "코웨이",
-   "close": 100400.0,
+   "code": "105560",
+   "name": "KB금융",
+   "close": 145000.0,
    "votes": 1,
-   "weighted_return_pct": 3.69,
+   "weighted_return_pct": 1.39,
    "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 13,
-   "code": "251270",
-   "name": "넷마블",
-   "close": 30450.0,
+   "code": "000250",
+   "name": "삼천당제약",
+   "close": 189900.0,
    "votes": 1,
-   "weighted_return_pct": 2.69,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 1.35,
+   "methods": "ML(LightGBM)"
   },
   {
    "rank": 14,
-   "code": "000150",
-   "name": "두산",
-   "close": 620000.0,
+   "code": "145020",
+   "name": "휴젤",
+   "close": 209500.0,
    "votes": 1,
-   "weighted_return_pct": 2.58,
+   "weighted_return_pct": 1.14,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 15,
-   "code": "078930",
-   "name": "GS",
-   "close": 69300.0,
+   "code": "222800",
+   "name": "심텍",
+   "close": 106900.0,
    "votes": 1,
-   "weighted_return_pct": 0.69,
+   "weighted_return_pct": 1.13,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 16,
-   "code": "031210",
-   "name": "서울보증보험",
-   "close": 37000.0,
+   "code": "086790",
+   "name": "하나금융지주",
+   "close": 118200.0,
    "votes": 1,
-   "weighted_return_pct": 0.61,
-   "methods": "ML(LightGBM)"
+   "weighted_return_pct": 1.12,
+   "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 17,
-   "code": "026960",
-   "name": "동서",
-   "close": 26350.0,
+   "code": "196170",
+   "name": "알테오젠",
+   "close": 186300.0,
    "votes": 1,
-   "weighted_return_pct": 0.41,
+   "weighted_return_pct": 1.08,
+   "methods": "ML(LightGBM)"
+  },
+  {
+   "rank": 18,
+   "code": "058470",
+   "name": "리노공업",
+   "close": 52400.0,
+   "votes": 1,
+   "weighted_return_pct": 1.07,
+   "methods": "ML(LightGBM)"
+  },
+  {
+   "rank": 19,
+   "code": "086520",
+   "name": "에코프로",
+   "close": 72900.0,
+   "votes": 1,
+   "weighted_return_pct": 1.06,
+   "methods": "ML(LightGBM)"
+  },
+  {
+   "rank": 20,
+   "code": "247540",
+   "name": "에코프로비엠",
+   "close": 92000.0,
+   "votes": 1,
+   "weighted_return_pct": 0.99,
+   "methods": "ML(LightGBM)"
+  },
+  {
+   "rank": 21,
+   "code": "240810",
+   "name": "원익IPS",
+   "close": 69700.0,
+   "votes": 1,
+   "weighted_return_pct": 0.93,
+   "methods": "ML(LightGBM)"
+  },
+  {
+   "rank": 22,
+   "code": "031980",
+   "name": "피에스케이홀딩스",
+   "close": 133900.0,
+   "votes": 1,
+   "weighted_return_pct": 0.9,
    "methods": "ML(LightGBM)"
   }
  ],
  "agents": [
   {
    "label": "기술적 분석",
-   "summary": "기준일 2026-11-24, 유니버스 150종목에 대한 기술적 복합점수(이동평균 배열·모멘텀·RSI·MACD·볼린저·거래량) 상위 10종목 중 과열·거래량 감소 신호가 겹친 3종목을 제외한 7종목이다. 전체적으로 MACD 히스토그램이 양(+)을 유지하거나 골든크로스가 발생한 종목이 다수이고 RSI는 54~62 구간에 분포해 과매수(75 이상) 종목은 없어 추세 추종 환경으로 판단된다. 다만 상위권 종목의 주간 변동성이 17~19%대로 높은 편이어서 기대수익률의 분산도 크며, 볼린저 상단을 이탈한 두 종목(현대오토에버 %b 1.15, 로보티즈 %b 1.11)은 거래량 증가(1.59배·1.51배)가 뒷받침된다는 점을 근거로 남겼으나 단기 되돌림 위험을 함께 안고 있다.",
+   "summary": "기준일 2026-11-27 유니버스 150종목을 이동평균 배열·모멘텀·RSI·MACD·볼린저·거래량 복합 점수로 스캔한 결과, 상위권은 로봇·바이오·자동차 소프트웨어 등 20일 신고가 돌파 종목에 집중되어 모멘텀 우위 국면이 확인된다. 상위 10종목 전부 MACD 히스토그램이 양(+)을 유지하고 20일 수익률이 +17% 이상, 시장 대비 초과수익이 +1.8~+34.7%p로 추세 추종 환경이 우호적이다. 다만 절반가량이 볼린저 상단을 이탈해 과열 신호를 동반하므로, %b 1.10 이상이거나 복합점수가 낮은 보로노이·레인보우로보틱스는 제외하고 RSI 60~72 구간에서 거래량이 수반된 8종목만 남겼다. RSI 75 이상 종목은 애초에 없었으나 주간 변동성이 10~19%대로 높은 편이어서 포지션 분산이 전제된다.",
    "llm_used": true,
-   "picks": 7
+   "picks": 8
   },
   {
    "label": "ML(LightGBM)",
-   "summary": "2026-11-24 기준 유니버스 150종목 패널로 학습한 LightGBM 횡단면 회귀(5거래일 지평)의 검증 IC는 +0.120으로, 단기 횡단면 순위 예측력은 유효한 범위에 있다. 다만 모델이 포착한 현재 시장 상태는 명확히 역풍이다 — '시장 20일 수익률 -11.21' 피처가 모든 상위 종목에 공통적으로 -1.1~-1.4%p의 감점으로 들어와, 종목 고유 알파가 지수 하락 기여분에 상당 부분 상쇄되고 있다. 그 결과 상위 종목 대부분의 예측 수익률이 +1% 미만에 머물고, 두산을 제외하면 절대 기대수익이 얇다. 기여 피처 구성을 보면 이번 회차의 상위 신호는 거의 전부 평균회귀형이다: 볼린저 %b가 0 이하로 밴드 하단을 이탈하고 RSI(14)가 20~32대인 과매도 종목에 +1.5%p 내외의 기여가 집중되며, 60일 수익률이 크게 마이너스인 종목에 추가 가점이 붙는다. 즉 추세추종이 아니라 급락 종목의 기술적 반등을 베팅하는 구성이므로, 지수 하락이 이어지면 평균회귀 가정이 깨져 예측이 동시에 틀릴 수 있는 상관 위험이 있다. 예측값이 0에 수렴한 SK텔레콤은 제외했고, 상위 1종목(두산, z +3.26)과 나머지(z +1.8~2.0) 사이의 신호 격차가 크므로 비중은 균등보다 두산 쪽에 치우치는 편이 모형 신뢰도와 정합적이다.",
+   "summary": "기준일 2026-11-27, 유니버스 150종목 1년 패널로 학습한 LightGBM 횡단면 회귀(5거래일 horizon)의 검증 IC는 +0.107로 신뢰 가능한 수준이며, 상위 10종목은 모두 예측 z-score +2.0 이상의 뚜렷한 우측 꼬리에 위치한다. 다만 예측의 성격을 보면 전 종목 공통으로 '시장 20일 수익률 -2.12(기여 +1.32~+1.47%p)'와 '시장 5일 수익률 +9.81(기여 +0.43~+0.65%p)'이 기여도 1·2위를 차지해, 이번 신호는 개별 종목 알파보다 '20일 조정 후 5일 급반등' 국면에서의 고베타·낙폭과대 반등 베팅에 가깝다. 개별 피처 기여는 60일선 이격도(-16~-31%)·MACD 히스토그램 전환 등 +0.05~+0.16%p에 불과해 종목 간 차별화가 작고, 반대로 20일 변동성(+48~+138)과 20일 고점 대비 낙폭(-23~-27%)이 -0.13~-0.41%p의 감점으로 들어와 있어 변동성이 높은 구간임을 모델 스스로 인식하고 있다. 예상 상승률 자체가 0.90~1.43%로 5일 기준 완만한 편이므로, 시장 반등이 꺾이면 신호 전체가 동시에 무력화되는 공통 요인 리스크를 감안해 종목별 분할·손절 기준을 병행하는 것이 합리적이다. 섹터도 반도체 장비·2차전지·바이오 3개에 집중되어 분산 효과가 제한적이다.",
    "llm_used": true,
-   "picks": 4
+   "picks": 10
   },
   {
    "label": "시계열(ARIMA/Prophet)",
-   "summary": "기준일 2026-11-24, 유니버스 150종목에 대해 로그수익률 ARIMA(p,0,q)를 AIC로 선택 적합하고 상위 후보를 Prophet 추세로 교차검증했다. 전반적으로 5거래일 누적 예측치(+0.8~+5.5%) 대비 표준오차가 ±7~21%로 커서 t-stat이 모두 0.54 이하이며, 이는 현재 시장이 방향성보다 변동성이 지배하는 국면임을 시사한다. 따라서 ARIMA가 백색잡음(0,0,0)을 선택한 종목과 Prophet 교차검증이 없거나 80% 구간이 음수를 포함한 종목(심텍·한진칼·피에스케이홀딩스·한국전력)은 제외하고, ARIMA 적합도(AIC)가 양호하고 Prophet과 방향이 일치하며 Prophet 80% 하한이 양수인 6종목만 남겼다. 남긴 종목도 t-stat 기준으로는 NAVER(0.54)·코웨이(0.50)만 상대적으로 신뢰할 만하며, 나머지는 추세 일치에 근거한 저신뢰 후보로 분할 접근이 필요하다.",
+   "summary": "기준일 2026-11-27, 150종목 유니버스에 로그수익률 ARIMA(p,0,q)를 AIC로 적합해 5거래일 누적 예측을 산출하고 상위 후보는 Prophet 추세로 교차검증했다. 모형 서열상 상위 10종목이 모두 양(+)의 누적 예측을 냈으나 예측표준오차가 점추정의 2~20배에 달해 t-stat이 전원 0.5 미만(0.08~0.49)이며, 이는 현재 한국시장 일간 수익률에 ARIMA가 포착할 선형 자기상관이 거의 없다는 뜻이므로 어느 종목도 통계적으로 유의한 상승 신호로 볼 수 없다. 따라서 Prophet과 방향이 불일치한 NAVER, 오차가 ±17~20%에 달해 신뢰구간이 무의미한 심텍·ISC, 예측치가 거래비용 수준(+0.7~0.9%)에 불과한 한국타이어·삼양식품을 제외하고, ARIMA·Prophet 방향이 일치하고 상대적 오차가 작은 5종목만 남겼다. 실제 집행 시에는 confidence 0.43~0.52라는 낮은 수치와 전원 t-stat 0.5 미만이라는 사실을 전제로 비중을 크게 낮추거나 관망하는 편이 합리적이다.",
    "llm_used": true,
-   "picks": 6
+   "picks": 5
   }
  ]
 }
