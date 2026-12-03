@@ -22,7 +22,7 @@
    "horizon": "5거래일 상승(세 방법 합의)",
    "page": "/ui/forecast",
    "asof": "2026-12-02",
-   "items": 20,
+   "items": 22,
    "error": null
   },
   "rs": {
@@ -207,7 +207,7 @@
    "pattern20": 28,
    "p_up": 0.47496983,
    "p_ex20": 0.446260152,
-   "forecast": 19,
+   "forecast": 20,
    "votes": 1,
    "forecast_expected_pct": 0.67,
    "rs": null,
@@ -348,6 +348,25 @@
    "grade": "강력매수"
   },
   {
+   "code": "003490",
+   "name": "대한항공",
+   "market": "KOSPI",
+   "count": 2,
+   "lake_pct": 59.050000000000004,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": 19,
+   "votes": 1,
+   "forecast_expected_pct": 0.79,
+   "rs": 16,
+   "rating": 75.0,
+   "grade": "매수"
+  },
+  {
    "code": "021240",
    "name": "코웨이",
    "market": "KOSPI",
@@ -440,6 +459,25 @@
    "forecast_expected_pct": 9.02,
    "rs": 41,
    "rating": 73.0,
+   "grade": "매수"
+  },
+  {
+   "code": "302440",
+   "name": "SK바이오사이언스",
+   "market": "KOSPI",
+   "count": 2,
+   "lake_pct": 26.529999999999998,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": 21,
+   "votes": 1,
+   "forecast_expected_pct": 0.59,
+   "rs": 29,
+   "rating": 71.6,
    "grade": "매수"
   },
   {
@@ -701,7 +739,7 @@
    "pattern20": null,
    "p_up": null,
    "p_ex20": null,
-   "forecast": 20,
+   "forecast": 22,
    "votes": 1,
    "forecast_expected_pct": 0.52,
    "rs": null,
@@ -2875,25 +2913,6 @@
    "grade": "매수"
   },
   {
-   "code": "003490",
-   "name": "대한항공",
-   "market": "KOSPI",
-   "count": 1,
-   "lake_pct": 59.050000000000004,
-   "scan": null,
-   "scan_expected_pct": null,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 16,
-   "rating": 75.0,
-   "grade": "매수"
-  },
-  {
    "code": "281740",
    "name": "레이크머티리얼즈",
    "market": "KOSDAQ",
@@ -4620,25 +4639,6 @@
    "forecast_expected_pct": null,
    "rs": 20,
    "rating": 76.3,
-   "grade": "매수"
-  },
-  {
-   "code": "302440",
-   "name": "SK바이오사이언스",
-   "market": "KOSPI",
-   "count": 1,
-   "lake_pct": 26.529999999999998,
-   "scan": null,
-   "scan_expected_pct": null,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 29,
-   "rating": 71.6,
    "grade": "매수"
   },
   {
@@ -12661,5 +12661,5 @@
   }
  ],
  "total": 664,
- "multi": 24
+ "multi": 26
 }

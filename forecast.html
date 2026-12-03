@@ -11,14 +11,14 @@
 <header class="topbar">
   <a class="brand" href="index.html">주식 분석 결과</a>
   <nav><a href="index.html" class="">요약</a><a href="cross.html" class="">방법론 교차표</a><a href="scan.html" class="">주식 스캔</a><a href="pattern.html" class="">패턴 분석</a><a href="forecast.html" class="on">주간 예측</a><a href="rs.html" class="">상대강도</a><a href="review.html" class="">시장 리뷰</a></nav>
-  <span class="built">생성 2026-12-03 23:10</span>
+  <span class="built">생성 2026-12-03 23:13</span>
 </header>
 <main>
 
 <h1>주간 예측 <span class="badge">기준일 2026-12-02</span></h1>
 
 <p class="hint">시가총액·거래대금 상위 150종목을 세 가지 방법으로 분석해 5거래일 뒤 오를 종목을 각각 고른 뒤, 둘 이상이 함께 고른 종목(합의)을 위에 둡니다.</p>
-<div class="tiles"><div class="tile"><span class="k">기술적 분석</span><span class="v">9종목</span><span class="s">AI 해석 포함</span></div><div class="tile"><span class="k">ML(LightGBM)</span><span class="v">7종목</span><span class="s">AI 해석 포함</span></div><div class="tile"><span class="k">시계열(ARIMA/Prophet)</span><span class="v">4종목</span><span class="s">AI 해석 포함</span></div></div>
+<div class="tiles"><div class="tile"><span class="k">기술적 분석</span><span class="v">9종목</span><span class="s">AI 해석 포함</span></div><div class="tile"><span class="k">ML(LightGBM)</span><span class="v">7종목</span><span class="s">AI 해석 포함</span></div><div class="tile"><span class="k">시계열(ARIMA/Prophet)</span><span class="v">6종목</span><span class="s">AI 해석 포함</span></div></div>
 <section class="card"><div class="table-wrap"><table><thead><tr><th class="num">순위</th><th>코드</th><th>종목</th><th class="num">현재가</th><th class="num">합의 수</th><th class="num">예상 상승률(가중)</th><th>함께 고른 방법</th></tr></thead><tbody>
 
 <tr><td class="num">1</td><td>277810</td><td>레인보우로보틱스</td><td class="num">567,000</td><td class="num">1</td><td class="num"><span class="up">+13.65%</span></td><td class="wrap">기술적 분석</td></tr>
@@ -57,15 +57,19 @@
 
 <tr><td class="num">18</td><td>096770</td><td>SK이노베이션</td><td class="num">96,800</td><td class="num">1</td><td class="num"><span class="up">+0.80%</span></td><td class="wrap">ML(LightGBM)</td></tr>
 
-<tr><td class="num">19</td><td>010950</td><td>S-Oil</td><td class="num">100,900</td><td class="num">1</td><td class="num"><span class="up">+0.67%</span></td><td class="wrap">ML(LightGBM)</td></tr>
+<tr><td class="num">19</td><td>003490</td><td>대한항공</td><td class="num">30,950</td><td class="num">1</td><td class="num"><span class="up">+0.79%</span></td><td class="wrap">시계열(ARIMA/Prophet)</td></tr>
 
-<tr><td class="num">20</td><td>240810</td><td>원익IPS</td><td class="num">74,500</td><td class="num">1</td><td class="num"><span class="up">+0.52%</span></td><td class="wrap">ML(LightGBM)</td></tr>
+<tr><td class="num">20</td><td>010950</td><td>S-Oil</td><td class="num">100,900</td><td class="num">1</td><td class="num"><span class="up">+0.67%</span></td><td class="wrap">ML(LightGBM)</td></tr>
+
+<tr><td class="num">21</td><td>302440</td><td>SK바이오사이언스</td><td class="num">39,000</td><td class="num">1</td><td class="num"><span class="up">+0.59%</span></td><td class="wrap">시계열(ARIMA/Prophet)</td></tr>
+
+<tr><td class="num">22</td><td>240810</td><td>원익IPS</td><td class="num">74,500</td><td class="num">1</td><td class="num"><span class="up">+0.52%</span></td><td class="wrap">ML(LightGBM)</td></tr>
 
 </tbody></table></div></section>
-<section class="card"><h2>방법별 총평</h2><ul><li><b>기술적 분석</b> — 2026-12-02 기준 유니버스 150종목을 이동평균 배열·모멘텀·RSI·MACD·볼린저·거래량 복합 점수로 스캔한 결과, 상위 종목 전원이 MACD 히스토그램 양(+) 유지와 20일 신고가 돌파/근접을 공통분모로 갖는 추세추종 국면이 확인된다. 복합 점수는 0.50~0.68 구간에 분포하고 RSI는 53~72.5로 대부분 과매수 경계(75) 아래이며, 로봇·바이오·전력기기·증권 업종에서 5일 평균 거래량이 20일 평균의 1.2~1.8배로 늘며 상승을 수반하는 패턴이 많다. 다만 상위군의 주간 변동성이 12~19%로 높아 추세 지속 시 수익률 탄력은 크지만 되돌림 폭도 크며, 볼린저 상단을 이탈한 과열 종목(미래에셋생명 %b 1.19)은 제외했다.</li><li><b>ML(LightGBM)</b> — 기준일 20261202, 유니버스 150종목 1년 패널로 학습한 LightGBM 횡단면 회귀(5거래일 지평)의 검증 IC는 +0.112로 임계치 0.03을 크게 상회해 모델 신뢰도 자체는 양호하다. 다만 SHAP 기여 구조를 보면 상위 픽 대부분의 1순위 요인이 &#39;시장 20일 수익률 -5.89%&#39;(기여 +1.4~+2.0%p)로 동일해, 이번 신호는 종목 고유 알파보다 지수 조정 후 반등을 노리는 공통 마켓 요인 베팅 성격이 강하다. 동시에 &#39;시장 5일 수익률 +13.87%&#39;가 -1.2~-1.8%p 감점으로 들어가 단기 급등 되돌림 위험이 이미 가격에 차감된 상태다. 종목 축에서는 60일 수익률 -25~-46%, 60일선 이격도 -18~-33%의 중기 과매도 평균회귀 신호가 공통되며, 상위 종목이 모두 같은 성격이라 요인 집중 리스크가 크다. 1위 현대로템(z +3.70)만 예상수익률 2.77%로 두드러지고 나머지는 0.5~1.5% 구간에 몰려 순위 간 변별력이 낮으므로, z-score 1.8 미만(피에스케이·현대건설·GS)은 거래비용 대비 기대값이 불충분해 제외하고 7종목으로 좁혔다. 지수가 다시 밀리면 공통 요인이 역방향으로 작동해 동반 손실이 날 수 있으니 분할 진입과 5일 내 기계적 청산을 권한다.</li><li><b>시계열(ARIMA/Prophet)</b> — 기준일 2026-12-02, 유니버스 150종목에 로그수익률 ARIMA(p,0,q) AIC 선택 적합 후 5거래일 누적 예측을 산출한 결과, 상위 9개 후보의 ARIMA 예측치는 +0.59~+2.54%에 그친 반면 표준오차는 ±6.89~±20.01%로 t-stat이 전부 0.08~0.36(0.5 미만)에 머물렀다. 즉 현 국면은 일간 수익률의 조건부 평균이 변동성에 완전히 압도된 저신호·고잡음 구간이며, 어떤 종목도 통계적으로 유의한 상승을 주장할 수 없다. 따라서 ARIMA 단독 신호는 모두 버리고, 독립 모형인 Prophet 추세 예측이 같은 방향을 지지한 4종목만 남겼다. 이 중 한진칼·삼성E&amp;A는 ARIMA(0,0,0)으로 선택되어 모형이 자기상관 구조를 전혀 찾지 못한 순수 드리프트 추정치이므로, 상승 근거의 대부분은 Prophet 추세에 의존한다는 점을 감안해야 한다. 전체적으로 확률 가중 베팅 성격이며, 신뢰도는 0.44~0.49로 낮게 유지한다.</li></ul></section>
+<section class="card"><h2>방법별 총평</h2><ul><li><b>기술적 분석</b> — 기준일 2026-12-02, 유니버스 150종목에 대한 5거래일 기술적 복합점수 상위군은 예외 없이 MACD 히스토그램 양(+)과 이동평균 정배열을 공유하며, 대체로 20일 신고가 돌파·근접 구간에서 거래량 증가를 수반하고 있어 추세 추종 환경이 우세한 국면으로 읽힌다. 다만 상위 점수대가 20일 수익률 +20~63%의 급등주로 쏠려 있어 5/20 이격 확대와 주간 변동성 15~19% 수준의 되돌림 위험이 동반된다. 볼린저 상단을 이탈한 2건 중 미래에셋생명은 %b 1.19·RSI 72.2·5일 거래량 3.23배·시장 대비 +47.1%p의 과열이 중첩되어 제외했고, 나머지 9종목은 RSI 53~72.5 구간에 머물러 과열 임계(75) 아래에서 추세가 유효하다고 판단했다. 전반적으로 모멘텀 상위군은 신고가 돌파형(일진전기·현대오토에버·HPSP·미래에셋증권)과 급등 지속형(레인보우로보틱스·보로노이·에이비엘바이오)으로 양분된다.</li><li><b>ML(LightGBM)</b> — 기준일 20261202, 유니버스 150종목 1년 패널로 학습한 LightGBM 5거래일 회귀 모델의 검증 IC는 +0.112로 단기 횡단면 예측치고는 유효 구간(0.03 이상)에 있어 신호 자체는 쓸 만한 수준이다. 다만 상위 종목 전체가 &#39;60일 수익률 -25~-46%, 60일선 이격도 -18~-33%&#39;라는 동일한 중기 과매도 반전 축에 몰려 있어 종목 간 분산이 사실상 없고, 한 번의 팩터 역전에 포트폴리오 전체가 같이 깨지는 구조적 집중 위험을 안고 있다. 특히 모든 종목 공통으로 &#39;시장 5일 수익률 +13.87 → -1.5%p 내외&#39;의 감점이 붙은 점은 지수가 직전 한 주에 이미 큰 폭으로 되돌려 반전 여력의 상당 부분이 소진됐음을 모델이 스스로 반영한 것으로, 반대로 &#39;시장 20일 수익률 -5.89&#39;가 +1.7~2.0%p의 최대 양의 기여를 내는 것은 월 단위 조정 뒤 기술적 되돌림을 노리는 베팅임을 보여준다. 1위 현대로템(z +3.70, +2.77%)을 제외하면 예측값이 1.5% 이하로 급격히 수렴해 실질 알파는 상위 2~3종목에 집중돼 있으므로, 균등 비중보다 예측 z-score 가중이 합리적이며 5거래일 내 반전이 확인되지 않으면 기계적으로 손절하는 운용을 권한다.</li><li><b>시계열(ARIMA/Prophet)</b> — 2026-12-02 기준 150종목 유니버스에 ARIMA(p,0,q) AIC 선택 적합 후 5거래일 누적수익률을 예측한 결과, 상위 후보 9개 전부가 t-stat 0.08~0.36으로 유의수준에 전혀 도달하지 못했다. 즉 현재 국면은 개별 종목 로그수익률의 조건부 평균이 분산에 압도되는 전형적인 저신호·고변동 구간이며, 점예측의 부호는 대체로 최근 180일 드리프트를 반영한 것에 가깝다. 그래서 선정 기준을 &#39;예측치 크기&#39;가 아니라 &#39;ARIMA가 실제 자기상관 구조를 잡아냈는지(차수 ≠ (0,0,0))&#39;와 &#39;Prophet 추세가 같은 방향을 교차확인하는지&#39;로 좁혀, 백색소음 적합이면서 표준오차가 ±14~20%에 달한 심텍·SK와 신호가 소멸한 에스원을 제외하고 6종목만 남겼다. 남긴 종목 중에서도 상대적으로 믿을 만한 것은 ARMA 구조와 낮은 표준오차를 함께 가진 코웨이(±6.97%, t 0.36)와 한국타이어앤테크놀로지(±8.80%, t 0.29)이며, 한진칼·삼성E&amp;A는 Prophet이 +14% 안팎의 강한 상승 추세를 가리키지만 ARIMA 쪽은 백색소음에 가까워 추세 모형 단독 신뢰에 해당한다. 전반적으로 비중은 작게, 분산해서, 손절 기준을 명확히 두고 접근할 국면이다.</li></ul></section>
 <p class="hint">JSON: <a href="data/forecast.json">data/forecast.json</a></p>
 
 </main>
-<footer class="foot">모든 수치는 과거 자료로 계산한 투자 참고 자료이며 매매 권유가 아닙니다. 투자 판단과 책임은 이용자에게 있습니다. · 생성 2026-12-03 23:10 · 각 표의 기준일이 30일보다 오래되면 '오래됨'으로 표시합니다.</footer>
+<footer class="foot">모든 수치는 과거 자료로 계산한 투자 참고 자료이며 매매 권유가 아닙니다. 투자 판단과 책임은 이용자에게 있습니다. · 생성 2026-12-03 23:13 · 각 표의 기준일이 30일보다 오래되면 '오래됨'으로 표시합니다.</footer>
 </body>
 </html>
