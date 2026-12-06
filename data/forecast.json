@@ -1,225 +1,225 @@
 {
- "asof": "2026-12-02",
+ "asof": "2026-12-03",
  "horizon_days": 5,
  "universe_size": 150,
  "rows": [
   {
    "rank": 1,
-   "code": "277810",
-   "name": "레인보우로보틱스",
-   "close": 567000.0,
-   "votes": 1,
-   "weighted_return_pct": 13.65,
-   "methods": "기술적 분석"
+   "code": "161390",
+   "name": "한국타이어앤테크놀로지",
+   "close": 57000.0,
+   "votes": 2,
+   "weighted_return_pct": 2.72,
+   "methods": "ML(LightGBM) · 시계열(ARIMA/Prophet)"
   },
   {
    "rank": 2,
-   "code": "298380",
-   "name": "에이비엘바이오",
-   "close": 46700.0,
-   "votes": 1,
-   "weighted_return_pct": 12.41,
-   "methods": "기술적 분석"
+   "code": "008930",
+   "name": "한미사이언스",
+   "close": 56900.0,
+   "votes": 2,
+   "weighted_return_pct": 1.81,
+   "methods": "ML(LightGBM) · 시계열(ARIMA/Prophet)"
   },
   {
    "rank": 3,
-   "code": "000500",
-   "name": "가온전선",
-   "close": 268500.0,
-   "votes": 1,
-   "weighted_return_pct": 11.34,
-   "methods": "기술적 분석"
+   "code": "003230",
+   "name": "삼양식품",
+   "close": 1261000.0,
+   "votes": 2,
+   "weighted_return_pct": 1.56,
+   "methods": "ML(LightGBM) · 시계열(ARIMA/Prophet)"
   },
   {
    "rank": 4,
-   "code": "310210",
-   "name": "보로노이",
-   "close": 141800.0,
+   "code": "298380",
+   "name": "에이비엘바이오",
+   "close": 47600.0,
    "votes": 1,
-   "weighted_return_pct": 10.6,
+   "weighted_return_pct": 12.62,
    "methods": "기술적 분석"
   },
   {
    "rank": 5,
-   "code": "307950",
-   "name": "현대오토에버",
-   "close": 391000.0,
+   "code": "226950",
+   "name": "올릭스",
+   "close": 113900.0,
    "votes": 1,
-   "weighted_return_pct": 10.31,
+   "weighted_return_pct": 11.57,
    "methods": "기술적 분석"
   },
   {
    "rank": 6,
-   "code": "103590",
-   "name": "일진전기",
-   "close": 63300.0,
+   "code": "307950",
+   "name": "현대오토에버",
+   "close": 415000.0,
    "votes": 1,
-   "weighted_return_pct": 10.08,
+   "weighted_return_pct": 11.36,
    "methods": "기술적 분석"
   },
   {
    "rank": 7,
-   "code": "403870",
-   "name": "HPSP",
-   "close": 43750.0,
+   "code": "180640",
+   "name": "한진칼",
+   "close": 267000.0,
    "votes": 1,
-   "weighted_return_pct": 9.62,
-   "methods": "기술적 분석"
+   "weighted_return_pct": 11.08,
+   "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 8,
-   "code": "000250",
-   "name": "삼천당제약",
-   "close": 193600.0,
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "close": 90800.0,
    "votes": 1,
-   "weighted_return_pct": 9.02,
+   "weighted_return_pct": 11.04,
    "methods": "기술적 분석"
   },
   {
    "rank": 9,
-   "code": "006800",
-   "name": "미래에셋증권",
-   "close": 25400.0,
+   "code": "031980",
+   "name": "피에스케이홀딩스",
+   "close": 150100.0,
    "votes": 1,
-   "weighted_return_pct": 8.95,
+   "weighted_return_pct": 10.9,
    "methods": "기술적 분석"
   },
   {
    "rank": 10,
-   "code": "180640",
-   "name": "한진칼",
-   "close": 274000.0,
+   "code": "403870",
+   "name": "HPSP",
+   "close": 45000.0,
    "votes": 1,
-   "weighted_return_pct": 8.25,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 10.77,
+   "methods": "기술적 분석"
   },
   {
    "rank": 11,
-   "code": "028050",
-   "name": "삼성E&A",
-   "close": 61700.0,
+   "code": "062040",
+   "name": "산일전기",
+   "close": 149300.0,
    "votes": 1,
-   "weighted_return_pct": 8.04,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 10.7,
+   "methods": "기술적 분석"
   },
   {
    "rank": 12,
-   "code": "161390",
-   "name": "한국타이어앤테크놀로지",
-   "close": 57100.0,
+   "code": "000500",
+   "name": "가온전선",
+   "close": 278000.0,
    "votes": 1,
-   "weighted_return_pct": 3.73,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 10.64,
+   "methods": "기술적 분석"
   },
   {
    "rank": 13,
-   "code": "064350",
-   "name": "현대로템",
-   "close": 68300.0,
+   "code": "028050",
+   "name": "삼성E&A",
+   "close": 65700.0,
    "votes": 1,
-   "weighted_return_pct": 2.77,
-   "methods": "ML(LightGBM)"
-  },
-  {
-   "rank": 14,
-   "code": "021240",
-   "name": "코웨이",
-   "close": 97800.0,
-   "votes": 1,
-   "weighted_return_pct": 2.3,
+   "weighted_return_pct": 4.46,
    "methods": "시계열(ARIMA/Prophet)"
   },
   {
-   "rank": 15,
-   "code": "011070",
-   "name": "LG이노텍",
-   "close": 311000.0,
+   "rank": 14,
+   "code": "066970",
+   "name": "엘앤에프",
+   "close": 72200.0,
    "votes": 1,
-   "weighted_return_pct": 1.5,
+   "weighted_return_pct": 3.25,
+   "methods": "ML(LightGBM)"
+  },
+  {
+   "rank": 15,
+   "code": "259960",
+   "name": "크래프톤",
+   "close": 197700.0,
+   "votes": 1,
+   "weighted_return_pct": 2.75,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 16,
-   "code": "066970",
-   "name": "엘앤에프",
-   "close": 67100.0,
+   "code": "096770",
+   "name": "SK이노베이션",
+   "close": 99100.0,
    "votes": 1,
-   "weighted_return_pct": 1.21,
+   "weighted_return_pct": 2.46,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 17,
-   "code": "000150",
-   "name": "두산",
-   "close": 669000.0,
+   "code": "033780",
+   "name": "KT&G",
+   "close": 168800.0,
    "votes": 1,
-   "weighted_return_pct": 0.92,
+   "weighted_return_pct": 2.43,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 18,
-   "code": "096770",
-   "name": "SK이노베이션",
-   "close": 96800.0,
+   "code": "010950",
+   "name": "S-Oil",
+   "close": 102300.0,
    "votes": 1,
-   "weighted_return_pct": 0.8,
+   "weighted_return_pct": 2.43,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 19,
-   "code": "003490",
-   "name": "대한항공",
-   "close": 30950.0,
+   "code": "352820",
+   "name": "하이브",
+   "close": 182000.0,
    "votes": 1,
-   "weighted_return_pct": 0.79,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 2.14,
+   "methods": "ML(LightGBM)"
   },
   {
    "rank": 20,
-   "code": "010950",
-   "name": "S-Oil",
-   "close": 100900.0,
+   "code": "329180",
+   "name": "HD현대중공업",
+   "close": 272500.0,
    "votes": 1,
-   "weighted_return_pct": 0.67,
+   "weighted_return_pct": 2.02,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 21,
-   "code": "302440",
-   "name": "SK바이오사이언스",
-   "close": 39000.0,
+   "code": "085620",
+   "name": "미래에셋생명",
+   "close": 25150.0,
    "votes": 1,
-   "weighted_return_pct": 0.59,
+   "weighted_return_pct": 1.62,
    "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 22,
-   "code": "240810",
-   "name": "원익IPS",
-   "close": 74500.0,
+   "code": "021240",
+   "name": "코웨이",
+   "close": 99200.0,
    "votes": 1,
-   "weighted_return_pct": 0.52,
-   "methods": "ML(LightGBM)"
+   "weighted_return_pct": 0.95,
+   "methods": "시계열(ARIMA/Prophet)"
   }
  ],
  "agents": [
   {
    "label": "기술적 분석",
-   "summary": "기준일 2026-12-02, 유니버스 150종목에 대한 5거래일 기술적 복합점수 상위군은 예외 없이 MACD 히스토그램 양(+)과 이동평균 정배열을 공유하며, 대체로 20일 신고가 돌파·근접 구간에서 거래량 증가를 수반하고 있어 추세 추종 환경이 우세한 국면으로 읽힌다. 다만 상위 점수대가 20일 수익률 +20~63%의 급등주로 쏠려 있어 5/20 이격 확대와 주간 변동성 15~19% 수준의 되돌림 위험이 동반된다. 볼린저 상단을 이탈한 2건 중 미래에셋생명은 %b 1.19·RSI 72.2·5일 거래량 3.23배·시장 대비 +47.1%p의 과열이 중첩되어 제외했고, 나머지 9종목은 RSI 53~72.5 구간에 머물러 과열 임계(75) 아래에서 추세가 유효하다고 판단했다. 전반적으로 모멘텀 상위군은 신고가 돌파형(일진전기·현대오토에버·HPSP·미래에셋증권)과 급등 지속형(레인보우로보틱스·보로노이·에이비엘바이오)으로 양분된다.",
+   "summary": "유니버스 150종목 중 이동평균 배열·모멘텀·RSI·MACD·볼린저·거래량 복합 점수 상위 10개를 받아, 과열 기준(RSI 75 이상 또는 밴드 상단 이탈과 과매수·거래량 급증 동시 발생)에 걸린 2종목을 제외하고 8종목을 선정했다. 선정 종목은 전원 MACD 히스토그램이 양(+1.46~+4.60%)을 유지하고 대부분 20일 신고가 돌파/근접 상태로 추세 지속 신호가 일관되며, 20일 수익률은 +9.3~+44.9% 범위다. RSI는 52.6~68.9로 과매수 구간 아래에 머물러 추가 상승 여력이 남아 있는 구간이며, 반도체 소재·장비(HPSP, 피에스케이홀딩스), 전력기기·전선(산일전기, 가온전선), SI·소프트웨어(LG씨엔에스, 현대오토에버), 바이오(에이비엘바이오, 올릭스)로 섹터가 분산돼 있다. 다만 4종목이 볼린저 상단부(%b 0.83~1.15)에 위치하고 주간 변동성이 14.6~19.1%로 높아 단기 변동 위험은 큰 편이다.",
    "llm_used": true,
-   "picks": 9
+   "picks": 8
   },
   {
    "label": "ML(LightGBM)",
-   "summary": "기준일 20261202, 유니버스 150종목 1년 패널로 학습한 LightGBM 5거래일 회귀 모델의 검증 IC는 +0.112로 단기 횡단면 예측치고는 유효 구간(0.03 이상)에 있어 신호 자체는 쓸 만한 수준이다. 다만 상위 종목 전체가 '60일 수익률 -25~-46%, 60일선 이격도 -18~-33%'라는 동일한 중기 과매도 반전 축에 몰려 있어 종목 간 분산이 사실상 없고, 한 번의 팩터 역전에 포트폴리오 전체가 같이 깨지는 구조적 집중 위험을 안고 있다. 특히 모든 종목 공통으로 '시장 5일 수익률 +13.87 → -1.5%p 내외'의 감점이 붙은 점은 지수가 직전 한 주에 이미 큰 폭으로 되돌려 반전 여력의 상당 부분이 소진됐음을 모델이 스스로 반영한 것으로, 반대로 '시장 20일 수익률 -5.89'가 +1.7~2.0%p의 최대 양의 기여를 내는 것은 월 단위 조정 뒤 기술적 되돌림을 노리는 베팅임을 보여준다. 1위 현대로템(z +3.70, +2.77%)을 제외하면 예측값이 1.5% 이하로 급격히 수렴해 실질 알파는 상위 2~3종목에 집중돼 있으므로, 균등 비중보다 예측 z-score 가중이 합리적이며 5거래일 내 반전이 확인되지 않으면 기계적으로 손절하는 운용을 권한다.",
+   "summary": "LightGBM 횡단면 회귀(유니버스 150종목, 1년 패널, 5거래일 horizon, 기준일 2026-12-03)의 검증 IC는 +0.097로 0.03 임계를 상회해 사용 가능한 수준이지만, 절대 수치로는 약한 예측력이므로 개별 종목 적중이 아니라 상위 바스켓 분산 보유 관점으로만 해석해야 합니다. SHAP 분해에서 상위 10종목 전부의 1위 기여 피처가 '시장 20일 수익률 +2.50'이며 기여폭이 +2.08~+2.72%p로, 예측 상승률(2.02~3.25%)의 대부분이 종목 알파가 아닌 공통 시장 베타에서 나옵니다. 종목 고유 요인은 +0.2~+0.6%p에 그치고 z-score도 +0.93~+1.59의 좁은 띠에 몰려 있어 횡단면 변별력이 낮고, 지수가 꺾이면 10개가 동시에 틀릴 상관 위험이 큽니다. 성격은 60일선 이격도 -20~-24%인 정유·중공업 낙폭과대 복원(SK이노베이션·S-Oil·HD현대중공업), 저변동 단기 반전 내수주(KT&G·삼양식품·한국타이어), 그리고 20일 변동성 111.78%의 고위험 반등(엘앤에프)으로 나뉩니다. 다만 '시장 5일 수익률 +17.13'이라는 극단값이 종목별로 가점과 감점으로 엇갈려 반영된 점은 단기 급등 직후 구간임을 시사하므로, 평균회귀에 대비해 비중을 낮추고 손절 기준을 함께 두는 운용이 적절합니다.",
    "llm_used": true,
-   "picks": 7
+   "picks": 10
   },
   {
    "label": "시계열(ARIMA/Prophet)",
-   "summary": "2026-12-02 기준 150종목 유니버스에 ARIMA(p,0,q) AIC 선택 적합 후 5거래일 누적수익률을 예측한 결과, 상위 후보 9개 전부가 t-stat 0.08~0.36으로 유의수준에 전혀 도달하지 못했다. 즉 현재 국면은 개별 종목 로그수익률의 조건부 평균이 분산에 압도되는 전형적인 저신호·고변동 구간이며, 점예측의 부호는 대체로 최근 180일 드리프트를 반영한 것에 가깝다. 그래서 선정 기준을 '예측치 크기'가 아니라 'ARIMA가 실제 자기상관 구조를 잡아냈는지(차수 ≠ (0,0,0))'와 'Prophet 추세가 같은 방향을 교차확인하는지'로 좁혀, 백색소음 적합이면서 표준오차가 ±14~20%에 달한 심텍·SK와 신호가 소멸한 에스원을 제외하고 6종목만 남겼다. 남긴 종목 중에서도 상대적으로 믿을 만한 것은 ARMA 구조와 낮은 표준오차를 함께 가진 코웨이(±6.97%, t 0.36)와 한국타이어앤테크놀로지(±8.80%, t 0.29)이며, 한진칼·삼성E&A는 Prophet이 +14% 안팎의 강한 상승 추세를 가리키지만 ARIMA 쪽은 백색소음에 가까워 추세 모형 단독 신뢰에 해당한다. 전반적으로 비중은 작게, 분산해서, 손절 기준을 명확히 두고 접근할 국면이다.",
+   "summary": "기준일 2026-12-03, 150종목 유니버스에 로그수익률 ARIMA(p,0,q)를 AIC로 적합해 5거래일 누적 예측을 산출하고 상위 후보를 Prophet 추세로 교차검증했다. 전체적으로 점예측 대비 예측 표준오차가 압도적으로 커서 t-stat이 0.07~0.27 구간에 머물렀고, 기준선 0.5를 넘는 종목이 하나도 없다는 점이 이번 회차의 핵심이다. 즉 모형은 방향성에 대한 약한 신호만 제공하며, 선정 종목은 '통계적 유의성'이 아니라 '상대 순위'로 이해해야 한다. ARIMA와 Prophet이 모두 같은 방향을 가리킨 한진칼·삼성E&A·한국타이어·코웨이가 상대적으로 근거가 두터우며, 그중에서도 오차가 가장 작은 코웨이(±6.98%)와 한국타이어(±8.79%)가 분산 대비 신호 품질이 가장 양호하다. 반대로 Prophet과 방향이 엇갈린 하나금융지주, 교차검증이 없고 드리프트가 음수인 효성중공업·레인보우로보틱스는 제외했다. 전반적으로 포지션 크기를 줄이고 분산해 접근할 국면이다.",
    "llm_used": true,
-   "picks": 6
+   "picks": 7
   }
  ]
 }
