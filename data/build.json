@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-07 01:42",
+ "built_at": "2026-12-07 01:47",
  "title": "주식 분석 결과",
  "pages": [
   "index.html",
@@ -36,7 +36,7 @@
    "asof": "2026-12-03",
    "stale": false,
    "age_days": 4,
-   "rows": 22,
+   "rows": 19,
    "error": null
   },
   "rs": {
