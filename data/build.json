@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-03 23:13",
+ "built_at": "2026-12-07 01:39",
  "title": "주식 분석 결과",
  "pages": [
   "index.html",
@@ -14,42 +14,42 @@
   "cross": {
    "asof": "2026-12-03",
    "stale": false,
-   "age_days": 0,
-   "rows": 664,
+   "age_days": 4,
+   "rows": 647,
    "error": null
   },
   "scan": {
    "asof": "2026-12-03",
    "stale": false,
-   "age_days": 0,
+   "age_days": 4,
    "rows": 7,
    "error": null
   },
   "pattern": {
-   "asof": "2026-12-02",
+   "asof": "2026-12-03",
    "stale": false,
-   "age_days": 1,
+   "age_days": 4,
    "rows": 30,
    "error": null
   },
   "forecast": {
    "asof": "2026-12-02",
    "stale": false,
-   "age_days": 1,
+   "age_days": 5,
    "rows": 22,
    "error": null
   },
   "rs": {
    "asof": "2026-12-02",
    "stale": false,
-   "age_days": 1,
+   "age_days": 5,
    "rows": 60,
    "error": null
   },
   "review": {
    "asof": "2026-12-03",
    "stale": false,
-   "age_days": 0,
+   "age_days": 4,
    "rows": null,
    "error": null
   }
