@@ -1,225 +1,207 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-08",
  "horizon_days": 5,
  "universe_size": 150,
  "rows": [
   {
    "rank": 1,
-   "code": "161390",
-   "name": "한국타이어앤테크놀로지",
-   "close": 55900.0,
+   "code": "161890",
+   "name": "한국콜마",
+   "close": 127500.0,
    "votes": 2,
-   "weighted_return_pct": 4.66,
+   "weighted_return_pct": 2.68,
    "methods": "ML(LightGBM) · 시계열(ARIMA/Prophet)"
   },
   {
    "rank": 2,
-   "code": "085620",
-   "name": "미래에셋생명",
-   "close": 23800.0,
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "close": 89900.0,
    "votes": 1,
-   "weighted_return_pct": 14.66,
+   "weighted_return_pct": 14.37,
    "methods": "기술적 분석"
   },
   {
    "rank": 3,
-   "code": "064400",
-   "name": "LG씨엔에스",
-   "close": 85000.0,
+   "code": "298380",
+   "name": "에이비엘바이오",
+   "close": 50000.0,
    "votes": 1,
-   "weighted_return_pct": 13.39,
+   "weighted_return_pct": 13.47,
    "methods": "기술적 분석"
   },
   {
    "rank": 4,
-   "code": "267260",
-   "name": "HD현대일렉트릭",
-   "close": 528000.0,
+   "code": "457190",
+   "name": "이수스페셜티케미컬",
+   "close": 87000.0,
    "votes": 1,
-   "weighted_return_pct": 11.29,
+   "weighted_return_pct": 13.46,
    "methods": "기술적 분석"
   },
   {
    "rank": 5,
-   "code": "062040",
-   "name": "산일전기",
-   "close": 134000.0,
+   "code": "307950",
+   "name": "현대오토에버",
+   "close": 405500.0,
    "votes": 1,
-   "weighted_return_pct": 10.71,
+   "weighted_return_pct": 12.16,
    "methods": "기술적 분석"
   },
   {
    "rank": 6,
-   "code": "298040",
-   "name": "효성중공업",
-   "close": 2167000.0,
+   "code": "006260",
+   "name": "LS",
+   "close": 235500.0,
    "votes": 1,
-   "weighted_return_pct": 10.58,
+   "weighted_return_pct": 11.22,
    "methods": "기술적 분석"
   },
   {
    "rank": 7,
-   "code": "000500",
-   "name": "가온전선",
-   "close": 252000.0,
+   "code": "267260",
+   "name": "HD현대일렉트릭",
+   "close": 544000.0,
    "votes": 1,
-   "weighted_return_pct": 10.37,
+   "weighted_return_pct": 10.66,
    "methods": "기술적 분석"
   },
   {
    "rank": 8,
    "code": "001440",
    "name": "대한전선",
-   "close": 20950.0,
+   "close": 21650.0,
    "votes": 1,
-   "weighted_return_pct": 10.28,
+   "weighted_return_pct": 9.92,
    "methods": "기술적 분석"
   },
   {
    "rank": 9,
-   "code": "010120",
-   "name": "LS ELECTRIC",
-   "close": 155700.0,
+   "code": "034730",
+   "name": "SK",
+   "close": 596000.0,
    "votes": 1,
-   "weighted_return_pct": 10.22,
+   "weighted_return_pct": 9.87,
    "methods": "기술적 분석"
   },
   {
    "rank": 10,
-   "code": "192820",
-   "name": "코스맥스",
-   "close": 330500.0,
+   "code": "302440",
+   "name": "SK바이오사이언스",
+   "close": 39250.0,
    "votes": 1,
-   "weighted_return_pct": 5.72,
-   "methods": "ML(LightGBM)"
+   "weighted_return_pct": 3.36,
+   "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 11,
-   "code": "352820",
-   "name": "하이브",
-   "close": 177000.0,
+   "code": "028050",
+   "name": "삼성E&A",
+   "close": 68700.0,
    "votes": 1,
-   "weighted_return_pct": 5.24,
-   "methods": "ML(LightGBM)"
+   "weighted_return_pct": 3.1,
+   "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 12,
-   "code": "259960",
-   "name": "크래프톤",
-   "close": 193900.0,
+   "code": "278470",
+   "name": "에이피알",
+   "close": 292000.0,
    "votes": 1,
-   "weighted_return_pct": 5.01,
+   "weighted_return_pct": 3.02,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 13,
-   "code": "035250",
-   "name": "강원랜드",
-   "close": 13290.0,
+   "code": "128940",
+   "name": "한미약품",
+   "close": 448000.0,
    "votes": 1,
-   "weighted_return_pct": 4.82,
+   "weighted_return_pct": 2.92,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 14,
-   "code": "000100",
-   "name": "유한양행",
-   "close": 77200.0,
+   "code": "192820",
+   "name": "코스맥스",
+   "close": 319500.0,
    "votes": 1,
-   "weighted_return_pct": 4.75,
-   "methods": "ML(LightGBM)"
+   "weighted_return_pct": 2.74,
+   "methods": "시계열(ARIMA/Prophet)"
   },
   {
    "rank": 15,
-   "code": "326030",
-   "name": "SK바이오팜",
-   "close": 90300.0,
+   "code": "352820",
+   "name": "하이브",
+   "close": 169700.0,
    "votes": 1,
-   "weighted_return_pct": 4.65,
+   "weighted_return_pct": 2.66,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 16,
-   "code": "009420",
-   "name": "한올바이오파마",
-   "close": 62500.0,
+   "code": "079550",
+   "name": "LIG디펜스앤에어로스페이스",
+   "close": 423000.0,
    "votes": 1,
-   "weighted_return_pct": 4.65,
+   "weighted_return_pct": 2.65,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 17,
-   "code": "302440",
-   "name": "SK바이오사이언스",
-   "close": 37700.0,
+   "code": "003230",
+   "name": "삼양식품",
+   "close": 1215000.0,
    "votes": 1,
-   "weighted_return_pct": 4.64,
+   "weighted_return_pct": 2.07,
    "methods": "ML(LightGBM)"
   },
   {
    "rank": 18,
-   "code": "028050",
-   "name": "삼성E&A",
-   "close": 66200.0,
+   "code": "039490",
+   "name": "키움증권",
+   "close": 231500.0,
    "votes": 1,
-   "weighted_return_pct": 3.96,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 1.97,
+   "methods": "ML(LightGBM)"
   },
   {
    "rank": 19,
-   "code": "108490",
-   "name": "로보티즈",
-   "close": 265500.0,
+   "code": "000150",
+   "name": "두산",
+   "close": 645000.0,
    "votes": 1,
-   "weighted_return_pct": 3.04,
-   "methods": "시계열(ARIMA/Prophet)"
+   "weighted_return_pct": 1.95,
+   "methods": "ML(LightGBM)"
   },
   {
    "rank": 20,
-   "code": "034730",
-   "name": "SK",
-   "close": 554000.0,
+   "code": "090430",
+   "name": "아모레퍼시픽",
+   "close": 141200.0,
    "votes": 1,
-   "weighted_return_pct": 1.43,
-   "methods": "시계열(ARIMA/Prophet)"
-  },
-  {
-   "rank": 21,
-   "code": "008930",
-   "name": "한미사이언스",
-   "close": 55900.0,
-   "votes": 1,
-   "weighted_return_pct": 1.13,
-   "methods": "시계열(ARIMA/Prophet)"
-  },
-  {
-   "rank": 22,
-   "code": "003490",
-   "name": "대한항공",
-   "close": 30650.0,
-   "votes": 1,
-   "weighted_return_pct": 0.9,
+   "weighted_return_pct": 1.38,
    "methods": "시계열(ARIMA/Prophet)"
   }
  ],
  "agents": [
   {
    "label": "기술적 분석",
-   "summary": "기준일 20261204, 유니버스 150종목 중 이동평균 배열·MACD·RSI·볼린저·거래량 복합점수 상위 10종목을 검토해 8종목을 채택했다. 전 종목 MACD 히스토그램이 양(+)이고 볼린저 %b 최고치가 0.95로 상단 밴드 이탈 종목은 없어 추세 지속 구간으로 판단되며, RSI는 51.5~66.0 범위에 분포해 과열(75 이상) 종목도 없다. 다만 채택 종목 중 6개가 전력설비·전선 업종(HD현대일렉트릭·효성중공업·산일전기·대한전선·가온전선·LS ELECTRIC)에 집중돼 복합점수가 동일 테마 모멘텀을 중복 포착한 구조이며, 대부분이 20일 고점 대비 -6~-12% 눌림 구간에 있어 재돌파 성공 여부가 5일 성과를 가른다. RSI 72.6에 거래량 비율 0.88배인 한올바이오파마와 복합점수 0.491·상대강도 -3.9%p인 레인보우로보틱스는 과열 및 모멘텀 둔화 사유로 제외했다.",
+   "summary": "기준일 2026-12-08, 유니버스 150종목에 대해 이동평균 배열·모멘텀·RSI·MACD·볼린저·거래량 복합 점수로 5거래일 전망을 산출했다. 상위권은 전력·전선(LS·HD현대일렉트릭·대한전선), IT서비스(LG씨엔에스·현대오토에버), 바이오·소재(에이비엘바이오·이수스페셜티케미컬)로 집중되어 섹터 모멘텀이 지수 대비 초과수익(최근 5일 시장 대비 +0.8~+23.7%p)을 내는 국면임을 보여준다. 채택 종목은 모두 MACD 히스토그램이 양(+)이거나 골든크로스 직후이고 RSI 56~65의 과열 이전 구간에 있어 추세 지속 가능성이 상대적으로 높다. 다만 20일 수익률이 20~45%에 달해 이미 상당폭 선반영됐고 주간 변동성이 12~18%로 높은 점, 볼린저 상단에 근접한 종목(LS %b 0.99, SK 0.96, LG씨엔에스 0.95)이 다수인 점은 단기 되돌림 위험 요인이다. 상단 밴드를 이탈한 삼성에스디에스(%b 1.07, RSI 73.6)와 과열 극단의 보로노이(%b 1.00, RSI 72.1, 20일 +68.2%)는 제외했다.",
    "llm_used": true,
    "picks": 8
   },
   {
    "label": "ML(LightGBM)",
-   "summary": "2026-12-04 기준 유니버스 150종목 1년 패널로 학습한 LightGBM 횡단면 회귀(5거래일 예측, n_iter 597)의 검증 IC는 +0.119로 임계치 0.03을 크게 상회해 모델 신뢰도는 통상 수준 이상이다. 다만 상위 종목 전부에서 최대 기여 피처가 '시장 20일 수익률 +3.59(기여 +3.8~4.3%p)'로 동일해, 예측 상승분의 80~90%가 종목 고유 알파가 아닌 시장 공통 베타에서 나온다. 종목 간 차별화는 5일 수익률 되돌림(−6~−8%), 볼린저 %b 하단, 20일 저점 대비 위치 등 잔여 0.3~1.4%p에서만 발생하므로 실질적으로 '시장 추세 추종 + 단기 과매도 되돌림' 바스켓이며, 지수가 꺾이면 포트폴리오 전체가 동시에 훼손되는 집중 위험이 있다. 예측 z-score는 +0.82~+1.37 구간으로 분산이 좁아 순위 간 우열도 크지 않고, 바이오(SK바이오팜·한올바이오파마·SK바이오사이언스·유한양행) 비중이 높아 섹터 편중도 함께 감안해야 한다. z-score 최상위였던 한진칼은 1일 −16.29%·20일 변동성 121.99의 이벤트성 급락 패턴이어서 모델의 되돌림 해석을 신뢰하기 어려워 제외했다.",
+   "summary": "기준일 2026-12-08, 유니버스 150종목 1년 패널로 학습한 LightGBM 횡단면 회귀(5거래일 horizon, n_iter 597)의 검증 IC는 +0.126으로 단기 예측 모델로는 유효한 신호 수준이다. 다만 SHAP 기여도를 보면 상위 10종목 전부에서 최대 기여 피처가 '시장 20일 수익률 +1.70'(+1.42~+2.05%p)로 동일해, 기대수익의 절반 이상이 종목 고유 알파가 아닌 시장 공통(베타성) 요인에서 나온다. 여기에 5일 수익률 -6~-13%, 5일선 이격도 -4~-7%가 양(+)의 기여로 얹히는 구조이므로, 모델이 현재 포착한 것은 '시장은 20일 기준 우상향인데 개별 종목은 주간 단위로 과도하게 밀린' 단기 평균회귀 국면이다. 동시에 '시장 5일 수익률 +0.83'이 공통 감점(-0.24~-0.34%p)으로 들어가 단기 반등이 이미 일부 소화됐음을 시사한다. 따라서 지수가 꺾이면 픽 전체가 동시에 틀릴 공통 리스크가 크므로 분할 진입과 5거래일 내 기계적 정리를 전제로 해석할 것을 권한다. 예측 분산 측면에서는 상위 3종목(z +2.7~+3.4)과 하위권(z +1.8)의 신뢰도 격차가 뚜렷해 상위 집중 배분이 합리적이다.",
    "llm_used": true,
-   "picks": 9
+   "picks": 8
   },
   {
    "label": "시계열(ARIMA/Prophet)",
-   "summary": "2026-12-04 기준 150종목 유니버스에 로그수익률 ARIMA(p,0,q) AIC 선택 적합을 돌린 결과, 상위 10개 후보의 t-stat이 모두 0.10~0.33으로 0.5를 밑돌아 5거래일 지평에서는 통계적으로 유의한 예측력이 확인되지 않았다. 다수 종목이 ARIMA(0,0,0), 즉 상수 드리프트만 남는 백색잡음 구조로 선택되었다는 점도 단기 자기상관이 거의 소멸했음을 시사한다. 따라서 아래 선정은 '유의한 상승 신호'가 아니라 '표준오차 대비 상대적으로 덜 불안정하고 Prophet 추세와 방향이 일치하는 후보'의 순위로 읽어야 하며, 한진칼(Prophet +43% 과대외삽)·가온전선·주성엔지니어링(SE 20% 초과·교차검증 부재)·NAVER(Prophet 방향 불일치)는 제외했다. 실제 운용 시 종목별 비중을 균등 이하로 두고 5거래일 뒤 재적합으로 갱신하는 것을 권한다.",
+   "summary": "기준일 2026-12-08, 유니버스 150종목에 대해 로그수익률 ARIMA(p,0,q) AIC 선택 적합 + Prophet 추세 교차검증을 수행했다. 상위 10종목의 5거래일 누적 예측치는 +0.73~+3.36%에 그치는 반면 예측 표준오차는 ±6.97~±20.13%p로, t-stat이 전원 0.08~0.25에 머물러 신뢰 기준선(0.5)을 넘는 종목이 없다. 즉 현 시점 한국 시장은 단기 수익률의 신호 대비 잡음 비율이 극단적으로 낮아, 어떤 종목도 통계적 유의성을 갖춘 상승 베팅 대상이 아니다. 또한 선택된 ARIMA 차수 상당수가 (0,0,0) 백색잡음으로 수렴해 자기상관 구조 자체가 거의 없음을 시사하며, 이 경우 예측치는 180일 평균 드리프트의 재진술에 가깝다. 따라서 Prophet 추세와 방향이 일치해 최소한의 교차검증을 통과한 5종목만 남기고 ARIMA 단독·초고분산 종목은 제외했으며, 남긴 종목도 모두 저신뢰 참고용으로 분산·소액 접근을 전제해야 한다. 업종 구성상 화장품(코스맥스·아모레퍼시픽·한국콜마)이 3종목으로 집중되어 사실상 단일 테마 노출임을 유의해야 한다.",
    "llm_used": true,
-   "picks": 6
+   "picks": 5
   }
  ]
 }
