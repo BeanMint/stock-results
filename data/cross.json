@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "methods": {
   "scan": {
    "label": "주식 스캔",
    "horizon": "20거래일 +10% 터치",
    "page": "/ui/scan",
-   "asof": "2026-12-07",
-   "items": 12,
+   "asof": "2026-12-09",
+   "items": 2,
    "error": null
   },
   "pattern": {
@@ -234,25 +234,6 @@
    "grade": "관심"
   },
   {
-   "code": "229640",
-   "name": "LS에코에너지",
-   "market": "KOSPI",
-   "count": 2,
-   "lake_pct": 94.17,
-   "scan": 1,
-   "scan_expected_pct": 0.81,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 222,
-   "rating": 38.0,
-   "grade": "중립"
-  },
-  {
    "code": "489460",
    "name": "바이오비쥬",
    "market": "KOSDAQ",
@@ -386,25 +367,6 @@
    "grade": "매수"
   },
   {
-   "code": "046970",
-   "name": "우리로",
-   "market": "KOSDAQ",
-   "count": 2,
-   "lake_pct": 82.52000000000001,
-   "scan": 8,
-   "scan_expected_pct": -0.23,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 271,
-   "rating": 44.1,
-   "grade": "중립"
-  },
-  {
    "code": "039490",
    "name": "키움증권",
    "market": "KOSPI",
@@ -440,25 +402,6 @@
    "forecast_expected_pct": null,
    "rs": 84,
    "rating": 62.5,
-   "grade": "관심"
-  },
-  {
-   "code": "064290",
-   "name": "인텍플러스",
-   "market": "KOSDAQ",
-   "count": 2,
-   "lake_pct": 80.53,
-   "scan": 7,
-   "scan_expected_pct": 1.09,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 183,
-   "rating": 57.9,
    "grade": "관심"
   },
   {
@@ -614,25 +557,6 @@
    "grade": "매수"
   },
   {
-   "code": "001820",
-   "name": "삼화콘덴서",
-   "market": "KOSPI",
-   "count": 2,
-   "lake_pct": 63.580000000000005,
-   "scan": 3,
-   "scan_expected_pct": 1.84,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 109,
-   "rating": 59.1,
-   "grade": "관심"
-  },
-  {
    "code": "294870",
    "name": "IPARK현대산업개발",
    "market": "KOSPI",
@@ -688,6 +612,25 @@
    "rs": 144,
    "rating": 54.6,
    "grade": "관심"
+  },
+  {
+   "code": "159010",
+   "name": "아스플로",
+   "market": "KOSDAQ",
+   "count": 2,
+   "lake_pct": 49.669999999999995,
+   "scan": 1,
+   "scan_expected_pct": -0.47,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": 88,
+   "rating": 65.8,
+   "grade": "매수"
   },
   {
    "code": "352820",
@@ -747,44 +690,6 @@
    "grade": "매수"
   },
   {
-   "code": "437730",
-   "name": "삼현",
-   "market": "KOSDAQ",
-   "count": 2,
-   "lake_pct": 25.83,
-   "scan": 5,
-   "scan_expected_pct": -1.13,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 9,
-   "rating": 82.4,
-   "grade": "강력매수"
-  },
-  {
-   "code": "125490",
-   "name": "한라캐스트",
-   "market": "KOSDAQ",
-   "count": 2,
-   "lake_pct": 20.93,
-   "scan": 9,
-   "scan_expected_pct": -0.68,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 63,
-   "rating": 71.7,
-   "grade": "매수"
-  },
-  {
    "code": "064400",
    "name": "LG씨엔에스",
    "market": "KOSPI",
@@ -821,25 +726,6 @@
    "rs": 23,
    "rating": 71.2,
    "grade": "매수"
-  },
-  {
-   "code": "412350",
-   "name": "레이저쎌",
-   "market": "KOSDAQ",
-   "count": 2,
-   "lake_pct": null,
-   "scan": 12,
-   "scan_expected_pct": -1.45,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 299,
-   "rating": 32.5,
-   "grade": "중립"
   },
   {
    "code": "009150",
@@ -1298,13 +1184,13 @@
    "grade": "관심"
   },
   {
-   "code": "007660",
-   "name": "이수페타시스",
+   "code": "229640",
+   "name": "LS에코에너지",
    "market": "KOSPI",
    "count": 1,
-   "lake_pct": 94.04,
-   "scan": 2,
-   "scan_expected_pct": 0.81,
+   "lake_pct": 94.17,
+   "scan": null,
+   "scan_expected_pct": null,
    "pattern": null,
    "pattern20": null,
    "p_up": null,
@@ -1312,9 +1198,9 @@
    "forecast": null,
    "votes": null,
    "forecast_expected_pct": null,
-   "rs": null,
-   "rating": null,
-   "grade": null
+   "rs": 222,
+   "rating": 38.0,
+   "grade": "중립"
   },
   {
    "code": "218410",
@@ -2058,6 +1944,25 @@
    "grade": "중립"
   },
   {
+   "code": "046970",
+   "name": "우리로",
+   "market": "KOSDAQ",
+   "count": 1,
+   "lake_pct": 82.52000000000001,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": 271,
+   "rating": 44.1,
+   "grade": "중립"
+  },
+  {
    "code": "138930",
    "name": "BNK금융지주",
    "market": "KOSPI",
@@ -2096,13 +2001,13 @@
    "grade": null
   },
   {
-   "code": "086390",
-   "name": "유니테스트",
+   "code": "064290",
+   "name": "인텍플러스",
    "market": "KOSDAQ",
    "count": 1,
-   "lake_pct": 80.93,
-   "scan": 4,
-   "scan_expected_pct": -1.66,
+   "lake_pct": 80.53,
+   "scan": null,
+   "scan_expected_pct": null,
    "pattern": null,
    "pattern20": null,
    "p_up": null,
@@ -2110,9 +2015,9 @@
    "forecast": null,
    "votes": null,
    "forecast_expected_pct": null,
-   "rs": null,
-   "rating": null,
-   "grade": null
+   "rs": 183,
+   "rating": 57.9,
+   "grade": "관심"
   },
   {
    "code": "009520",
@@ -3084,6 +2989,25 @@
    "grade": null
   },
   {
+   "code": "001820",
+   "name": "삼화콘덴서",
+   "market": "KOSPI",
+   "count": 1,
+   "lake_pct": 63.580000000000005,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": 109,
+   "rating": 59.1,
+   "grade": "관심"
+  },
+  {
    "code": "036540",
    "name": "SFA반도체",
    "market": "KOSDAQ",
@@ -3578,25 +3502,6 @@
    "grade": "관심"
   },
   {
-   "code": "253590",
-   "name": "네오셈",
-   "market": "KOSDAQ",
-   "count": 1,
-   "lake_pct": 54.04,
-   "scan": 6,
-   "scan_expected_pct": -1.58,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": null,
-   "rating": null,
-   "grade": null
-  },
-  {
    "code": "039830",
    "name": "오로라",
    "market": "KOSDAQ",
@@ -3842,25 +3747,6 @@
    "rs": 176,
    "rating": 50.7,
    "grade": "관심"
-  },
-  {
-   "code": "159010",
-   "name": "아스플로",
-   "market": "KOSDAQ",
-   "count": 1,
-   "lake_pct": 49.669999999999995,
-   "scan": null,
-   "scan_expected_pct": null,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": 88,
-   "rating": 65.8,
-   "grade": "매수"
   },
   {
    "code": "100590",
@@ -4965,6 +4851,25 @@
    "grade": "관심"
   },
   {
+   "code": "437730",
+   "name": "삼현",
+   "market": "KOSDAQ",
+   "count": 1,
+   "lake_pct": 25.83,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": 9,
+   "rating": 82.4,
+   "grade": "강력매수"
+  },
+  {
    "code": "281740",
    "name": "레이크머티리얼즈",
    "market": "KOSDAQ",
@@ -5229,6 +5134,25 @@
    "rs": 126,
    "rating": 64.0,
    "grade": "관심"
+  },
+  {
+   "code": "125490",
+   "name": "한라캐스트",
+   "market": "KOSDAQ",
+   "count": 1,
+   "lake_pct": 20.93,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": 63,
+   "rating": 71.7,
+   "grade": "매수"
   },
   {
    "code": "032500",
@@ -6732,6 +6656,25 @@
    "grade": "매수"
   },
   {
+   "code": "340810",
+   "name": "시선AI",
+   "market": "KOSDAQ",
+   "count": 1,
+   "lake_pct": 1.9900000000000002,
+   "scan": 2,
+   "scan_expected_pct": 3.76,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": null,
+   "rating": null,
+   "grade": null
+  },
+  {
    "code": "000650",
    "name": "천일고속",
    "market": "KOSPI",
@@ -6882,44 +6825,6 @@
    "rs": 6,
    "rating": 79.8,
    "grade": "매수"
-  },
-  {
-   "code": "109670",
-   "name": "씨싸이트",
-   "market": "KOSDAQ",
-   "count": 1,
-   "lake_pct": null,
-   "scan": 10,
-   "scan_expected_pct": 3.79,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": null,
-   "rating": null,
-   "grade": null
-  },
-  {
-   "code": "172670",
-   "name": "에이엘티",
-   "market": "KOSDAQ",
-   "count": 1,
-   "lake_pct": null,
-   "scan": 11,
-   "scan_expected_pct": -0.78,
-   "pattern": null,
-   "pattern20": null,
-   "p_up": null,
-   "p_ex20": null,
-   "forecast": null,
-   "votes": null,
-   "forecast_expected_pct": null,
-   "rs": null,
-   "rating": null,
-   "grade": null
   },
   {
    "code": "000150",
@@ -11368,6 +11273,25 @@
    "grade": "중립"
   },
   {
+   "code": "412350",
+   "name": "레이저쎌",
+   "market": "KOSDAQ",
+   "count": 1,
+   "lake_pct": null,
+   "scan": null,
+   "scan_expected_pct": null,
+   "pattern": null,
+   "pattern20": null,
+   "p_up": null,
+   "p_ex20": null,
+   "forecast": null,
+   "votes": null,
+   "forecast_expected_pct": null,
+   "rs": 299,
+   "rating": 32.5,
+   "grade": "중립"
+  },
+  {
    "code": "053080",
    "name": "케이엔솔",
    "market": "KOSDAQ",
@@ -11387,6 +11311,6 @@
    "grade": "중립"
   }
  ],
- "total": 597,
- "multi": 42
+ "total": 593,
+ "multi": 36
 }

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-09 17:28",
+ "built_at": "2026-12-09 23:10",
  "title": "주식 분석 결과",
  "pages": [
   "index.html",
@@ -12,17 +12,17 @@
  ],
  "sources": {
   "cross": {
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "stale": false,
-   "age_days": 1,
-   "rows": 597,
+   "age_days": 0,
+   "rows": 593,
    "error": null
   },
   "scan": {
-   "asof": "2026-12-07",
+   "asof": "2026-12-09",
    "stale": false,
-   "age_days": 2,
-   "rows": 12,
+   "age_days": 0,
+   "rows": 7,
    "error": null
   },
   "pattern": {
